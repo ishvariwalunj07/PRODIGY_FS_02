@@ -1,3 +1,6 @@
+# PRODIGY_FS_02
+>>>>>>> 773f8e885389d2593317d5abecbcd129e67ebc2a
+
 # Employees Management System (EMS)
 
 
@@ -126,5 +129,4 @@ The EMS addresses key challenges faced by small to medium-sized organizations, s
 * Authentication: JSON Web Tokens (JWT)
 
 * Version Control: Git, GitHub
-
 
